@@ -1,3 +1,10 @@
-1. blah
-2. blah blah
-3. blah blah blah
+1. Respond multiple content-types per coproduct endpoint (see https://github.com/finagle/finch/issues/575)
+2. Content-type negotiation based on `Accept` header (see https://github.com/finagle/finch/issues/510)
+3. Accept multiple content-types per endpoint (see https://github.com/finagle/finch/issues/562)
+4. `finch-generic`, a standalone package providing generic derivation (see https://github.com/finagle/finch/issues/528)
+5. JSON streaming request (see https://github.com/finagle/finch/issues/336 and https://github.com/finagle/finch/pull/557)
+6. Figure out whether or not to keep `ValidationRule` (see https://github.com/finagle/finch/issues/513)
+7. Better API for `io.finch.items` (see https://github.com/finagle/finch/issues/529)
+8. Decode JSON directly from `Buf` (see https://github.com/finagle/finch/issues/511)
+9. Better story for `Encode.*[Exception]` (see https://github.com/finagle/finch/issues/547)
+10. Reduce the performance gap between Finagle/Finch to 10% (see https://github.com/finagle/finch#performance)
