@@ -1,6 +1,6 @@
 1. Respond multiple content-types per coproduct endpoint (see [#575][575])
 2. Content-type negotiation based on `Accept` header (see [#510][510])
-3. Accept multiple content-types per endpoint (see [#562][562] and [#335][335])
+3. Accept multiple content-types per `body*` endpoint (see [#562][562] and [#335][335])
 4. `finch-generic`, a standalone package providing generic derivation (see [#528][528])
 5. JSON streaming request (see [#336][336] and [#557][557])
 6. Figure out whether or not to keep `ValidationRule` (see [#513][513])
