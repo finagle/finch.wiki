@@ -7,7 +7,8 @@
 7. Better API for `io.finch.items` (see [#529][529])
 8. Decode JSON directly from `Buf` (see [#511][511])
 9. Better story for `Encode.*[Exception]` (see [#547][547])
-10. Reduce the performance gap between Finagle/Finch to 10% (see https://github.com/finagle/finch#performance)
+10. ADT representing `Endpoint`s metadata (see [#581][581])
+11. Reduce the performance gap between Finagle/Finch to 10% (see https://github.com/finagle/finch#performance)
 
 [575]: https://github.com/finagle/finch/issues/575
 [510]: https://github.com/finagle/finch/issues/510
@@ -20,3 +21,4 @@
 [529]: https://github.com/finagle/finch/issues/529
 [511]: https://github.com/finagle/finch/issues/511
 [547]: https://github.com/finagle/finch/issues/547
+[581]: https://github.com/finagle/finch/issues/581
