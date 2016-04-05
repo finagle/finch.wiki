@@ -1,4 +1,4 @@
-1. Respond multiple content-types per coproduct endpoint (see [#575][575])
+1. <s>Respond multiple content-types per coproduct endpoint (see [#575][575])</s> -- fixed in [#583][583]
 2. Content-type negotiation based on `Accept` header (see [#510][510])
 3. Accept multiple content-types per `body*` endpoint (see [#562][562] and [#335][335])
 4. `finch-generic`, a standalone package providing generic derivation (see [#528][528])
@@ -22,3 +22,4 @@
 [511]: https://github.com/finagle/finch/issues/511
 [547]: https://github.com/finagle/finch/issues/547
 [581]: https://github.com/finagle/finch/issues/581
+[583]: https://github.com/finagle/finch/pull/583
