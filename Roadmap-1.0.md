@@ -7,7 +7,7 @@
 7. <s>Decode JSON directly from `Buf`</s> (see [#511][511])
 8. Better story for `Encode.*[Exception]` (see [#547][547], [Finch No Exceptions](https://gist.github.com/vkostyukov/6192a5280e485661d3d5f88dd5899f54))
 9. ADT representing `Endpoint`s metadata (see [#581][581])
-10. <s>Reduce the performance gap between Finagle/Finch to 10% (see https://github.com/finagle/finch#performance)</s>
+10. <s>Reduce the performance gap between Finagle/Finch to 5%</s>
 
 [575]: https://github.com/finagle/finch/issues/575
 [510]: https://github.com/finagle/finch/issues/510
