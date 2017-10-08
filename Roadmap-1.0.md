@@ -1,13 +1,12 @@
 1. <s>Respond multiple content-types per coproduct endpoint</s> (see [#575][575], [#583][583], and [#794][794])
-2. Accept multiple content-types per `body*` endpoint (see [#562][562] and [#335][335])
-3. <s> `finch-generic`, a standalone package providing generic derivation</s> (see [#528][528])
-4. <s>JSON streaming request</s> (see [#336][336], [#557][557], and [#812][812])
-5. Figure out whether or not to keep `ValidationRule` (see [#513][513])
+2. <s> `finch-generic`, a standalone package providing generic derivation</s> (see [#528][528])
+3. <s>JSON streaming request</s> (see [#336][336], [#557][557], and [#812][812])
+4. Figure out whether or not to keep `ValidationRule` (see [#513][513])
 5. Better API for `io.finch.items` (see [#529][529])
-7. <s>Decode JSON directly from `Buf`</s> (see [#511][511])
-8. Better story for `Encode.*[Exception]` (see [#547][547], [Finch No Exceptions](https://gist.github.com/vkostyukov/6192a5280e485661d3d5f88dd5899f54))
-9. ADT representing `Endpoint`s metadata (see [#581][581])
-10. <s>Reduce the performance gap between Finagle/Finch to 5%</s>
+6. <s>Decode JSON directly from `Buf`</s> (see [#511][511])
+7. Better story for `Encode.*[Exception]` (see [#547][547], [Finch No Exceptions](https://gist.github.com/vkostyukov/6192a5280e485661d3d5f88dd5899f54))
+8. ADT representing `Endpoint`s metadata (see [#581][581])
+9. <s>Reduce the performance gap between Finagle/Finch to 5%</s>
 
 [575]: https://github.com/finagle/finch/issues/575
 [510]: https://github.com/finagle/finch/issues/510
